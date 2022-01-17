@@ -21,7 +21,7 @@ Here is my documentation
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=lHJN6IO6jYI">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://github.com/Schi005/user-assistance-sabrina/blob/main/Screen%20Shot%202022-01-17%20at%2010.18.47%20AM.png">
       </a>
 </div>
           
