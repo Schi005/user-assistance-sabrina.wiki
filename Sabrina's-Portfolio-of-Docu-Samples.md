@@ -19,4 +19,11 @@ Here is my documentation
 
 ![This is a dog](https://github.com/Schi005/user-assistance-sabrina/blob/main/Screen%20Shot%202022-01-17%20at%209.58.56%20AM.png)
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=lHJN6IO6jYI">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+          
+
 schi005@fiu.edu
