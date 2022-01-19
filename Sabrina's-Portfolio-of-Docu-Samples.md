@@ -27,3 +27,19 @@ Here is my documentation
           
 
 schi005@fiu.edu
+
+# What are the features of the standard calculator
+## Summary 
+In this section the features and functions of the standard calculator will be outlined.
+### Detailed Overview
+You can use the calculator to:
+* Addition
+* Subtraction
+* Multiplication
+* Divide 
+* Calculate percentages
+
+### How to use the addition function
+To add two numbers together, press the number, press the addition button (+), press another number  then press the equal sign (=). 
+*  1 + 3 = 4
+* 22 + 22 = 44
